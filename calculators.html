@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fitness Calculators — BMI, BMR, Calories, Body Fat, Protein | IRONFORGE</title>
+<meta name="description" content="Free fitness calculators: BMI, BMR (Mifflin-St Jeor), daily calorie targets, US Navy body-fat estimate and daily protein requirement.">
+<link rel="canonical" href="calculators.html"><meta name="robots" content="index,follow">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How is BMI calculated?","acceptedAnswer":{"@type":"Answer","text":"BMI equals weight in kilograms divided by height in metres squared."}},{"@type":"Question","name":"Which formula is used for BMR?","acceptedAnswer":{"@type":"Answer","text":"The Mifflin-St Jeor equation, the most accurate general-use BMR formula."}}]}
+</script>
+</head>
+<body data-page="calculators">
+<div id="header"></div>
+<main class="container section">
+  <div class="breadcrumb"><a href="index.html">Home</a> / Calculators</div><h1>Fitness Calculators</h1>
+  <p class="lead">Five evidence-based tools. Enter your numbers, get your targets, then pair them with a <a href="nutrition.html" style="color:var(--accent-2)">nutrition plan</a>.</p>
+  <div class="grid grid-2" style="margin-top:1.6rem;align-items:start">
+    <form id="bmi-form" class="panel"><h3>BMI</h3>
+      <div class="grid grid-2" style="gap:.8rem;margin-top:.7rem">
+        <div class="field"><label for="bmi-w">Weight (kg)</label><input type="number" id="bmi-w" min="1" max="400" step="0.1" required></div>
+        <div class="field"><label for="bmi-h">Height (cm)</label><input type="number" id="bmi-h" min="80" max="250" required></div></div>
+      <button class="btn btn-primary btn-sm">Calculate BMI</button><div id="bmi-out" style="margin-top:.8rem"></div></form>
+    <form id="bmr-form" class="panel"><h3>BMR (resting calories)</h3>
+      <div class="grid grid-2" style="gap:.8rem;margin-top:.7rem">
+        <div class="field"><label for="bmr-w">Weight (kg)</label><input type="number" id="bmr-w" required></div>
+        <div class="field"><label for="bmr-h">Height (cm)</label><input type="number" id="bmr-h" required></div>
+        <div class="field"><label for="bmr-a">Age</label><input type="number" id="bmr-a" min="10" max="100" required></div>
+        <div class="field"><label for="bmr-s">Sex</label><select id="bmr-s"><option value="m">Male</option><option value="f">Female</option></select></div></div>
+      <button class="btn btn-primary btn-sm">Calculate BMR</button><div id="bmr-out" style="margin-top:.8rem"></div></form>
+    <form id="tdee-form" class="panel"><h3>Daily calories (TDEE)</h3>
+      <div class="grid grid-2" style="gap:.8rem;margin-top:.7rem">
+        <div class="field"><label for="tdee-w">Weight (kg)</label><input type="number" id="tdee-w" required></div>
+        <div class="field"><label for="tdee-h">Height (cm)</label><input type="number" id="tdee-h" required></div>
+        <div class="field"><label for="tdee-a">Age</label><input type="number" id="tdee-a" required></div>
+        <div class="field"><label for="tdee-s">Sex</label><select id="tdee-s"><option value="m">Male</option><option value="f">Female</option></select></div></div>
+      <div class="field"><label for="tdee-act">Activity level</label>
+        <select id="tdee-act"><option value="1.2">Sedentary (desk job)</option><option value="1.375" selected>Light (1–3 workouts/wk)</option><option value="1.55">Moderate (3–5)</option><option value="1.725">Very active (6–7)</option><option value="1.9">Athlete (2x/day)</option></select></div>
+      <button class="btn btn-primary btn-sm">Calculate calories</button><div id="tdee-out" style="margin-top:.8rem"></div></form>
+    <form id="bf-form" class="panel"><h3>Body fat estimate (US Navy)</h3>
+      <div class="grid grid-2" style="gap:.8rem;margin-top:.7rem">
+        <div class="field"><label for="bf-w">Weight (kg)</label><input type="number" id="bf-w" required></div>
+        <div class="field"><label for="bf-h">Height (cm)</label><input type="number" id="bf-h" required></div>
+        <div class="field"><label for="bf-neck">Neck (cm)</label><input type="number" id="bf-neck" required></div>
+        <div class="field"><label for="bf-waist">Waist (cm)</label><input type="number" id="bf-waist" required></div></div>
+      <p style="font-size:.8rem;color:var(--muted)">Formula shown is for men. For a female-specific estimate, use a coach calliper test in-club.</p>
+      <button class="btn btn-primary btn-sm">Estimate body fat</button><div id="bf-out" style="margin-top:.8rem"></div></form>
+    <form id="pro-form" class="panel"><h3>Daily protein</h3>
+      <div class="grid grid-2" style="gap:.8rem;margin-top:.7rem">
+        <div class="field"><label for="pro-w">Weight (kg)</label><input type="number" id="pro-w" required></div>
+        <div class="field"><label for="pro-act">Training volume</label>
+          <select id="pro-act"><option value="light">Light (1–3 sessions/wk)</option><option value="moderate" selected>Moderate (3–5)</option><option value="hard">Hard (6+)</option></select></div></div>
+      <button class="btn btn-primary btn-sm">Calculate protein</button><div id="pro-out" style="margin-top:.8rem"></div></form>
+  </div>
+</main>
+<div id="footer"></div><div id="toasts" aria-live="polite"></div>
+<script src="js/data.js" defer></script><script src="js/core.js" defer></script><script src="js/main.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Member Reviews & Testimonials — IRONFORGE Gym</title>
+<meta name="description" content="Read verified member reviews of IRONFORGE and submit your own. Star ratings, real results, real coaching.">
+<link rel="canonical" href="reviews.html"><meta name="robots" content="index,follow">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="reviews">
+<div id="header"></div>
+<main>
+  <div class="page-head container"><div class="breadcrumb"><a href="index.html">Home</a> / Reviews</div><h1>Member Reviews</h1>
+  <p class="lead">Unfiltered words from the floor. Every review is moderated by staff before publishing.</p></div>
+  <section class="section container">
+    <div class="grid grid-3" id="reviews-grid"></div>
+    <form id="review-form" class="panel" style="max-width:560px;margin-top:2.4rem">
+      <h3>Write a review</h3>
+      <div class="field" style="margin-top:.7rem"><label for="rname">Your name</label><input id="rname" name="rname" required></div>
+      <div class="field"><label for="rrating">Rating</label>
+        <select id="rrating" name="rrating"><option value="5">★★★★★ Excellent</option><option value="4">★★★★ Good</option><option value="3">★★★ OK</option><option value="2">★★ Poor</option><option value="1">★ Bad</option></select></div>
+      <div class="field"><label for="rtext">Your review (min 15 characters)</label><textarea id="rtext" name="rtext" rows="4" required minlength="15"></textarea></div>
+      <p class="form-msg" id="rv-msg" role="alert"></p>
+      <button class="btn btn-primary">Submit Review</button>
+    </form>
+  </section>
+</main>
+<div id="footer"></div><div id="toasts" aria-live="polite"></div>
+<script src="js/data.js" defer></script><script src="js/core.js" defer></script><script src="js/main.js" defer></script>
+</body>
+</html>

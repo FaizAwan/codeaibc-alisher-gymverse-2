@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Member Dashboard — IRONFORGE Gym</title>
+<meta name="description" content="Your IRONFORGE member dashboard: membership, workouts, bookings, attendance, goals and profile.">
+<link rel="canonical" href="dashboard.html"><meta name="robots" content="noindex,follow">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="dashboard">
+<div id="header"></div>
+<main class="container section">
+  <h1 id="welcome">Welcome back</h1>
+  <div class="grid grid-2" style="margin-top:1.6rem">
+    <section class="panel"><h3>Membership</h3><div id="mem-info" style="margin-top:.5rem"></div></section>
+    <section class="panel"><h3>Workout progress</h3><div id="wk-progress" style="margin-top:.5rem;font-size:.92rem"></div></section>
+    <section class="panel"><h3>Upcoming bookings</h3><div id="upcoming" style="margin-top:.5rem"></div>
+      <div style="display:flex;gap:.5rem;margin-top:.8rem"><a class="btn btn-ghost btn-sm" href="classes.html">Book a class</a><a class="btn btn-ghost btn-sm" href="trainers.html">Book a trainer</a></div></section>
+    <section class="panel"><h3>Latest notifications</h3><div id="dash-notifs" style="margin-top:.5rem"></div>
+      <a class="btn btn-ghost btn-sm" href="notifications.html" style="margin-top:.8rem">All notifications</a></section>
+  </div>
+  <div class="grid grid-2" style="margin-top:1.2rem">
+    <section class="panel"><h3>My goals</h3>
+      <div id="goals-list" style="margin:.6rem 0"></div>
+      <form id="goal-form" style="display:flex;gap:.5rem"><input id="goal-input" placeholder="e.g. squat 100kg by June" aria-label="New goal" required><button class="btn btn-primary btn-sm">Add</button></form></section>
+    <section class="panel"><h3>Profile settings</h3>
+      <form id="profile-form" style="margin-top:.6rem">
+        <div class="field"><label for="pf-name">Name</label><input id="pf-name" name="name" required></div>
+        <div class="field"><label for="pf-phone">Phone</label><input id="pf-phone" name="phone" type="tel"></div>
+        <div class="field"><label for="pf-goal">Goal</label><input id="pf-goal" name="goal"></div>
+        <button class="btn btn-primary btn-sm">Save profile</button></form></section>
+  </div>
+  <section class="panel" style="margin-top:1.2rem"><h3>Recent attendance</h3><div id="att-history" style="margin-top:.6rem"></div></section>
+  <div style="display:flex;gap:.5rem;margin-top:1.2rem;flex-wrap:wrap">
+    <a class="btn btn-ghost btn-sm" href="scheduler.html">Scheduler</a>
+    <a class="btn btn-ghost btn-sm" href="attendance.html">Attendance</a>
+    <a class="btn btn-ghost btn-sm" href="payments.html">Payments</a>
+    <a class="btn btn-ghost btn-sm" href="membership.html">Upgrade plan</a>
+  </div>
+</main>
+<div id="footer"></div><div id="toasts" aria-live="polite"></div>
+<script src="js/data.js" defer></script><script src="js/core.js" defer></script><script src="js/member.js" defer></script>
+</body>
+</html>

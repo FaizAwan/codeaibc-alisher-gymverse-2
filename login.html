@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Member Login — IRONFORGE Gym</title>
+<meta name="description" content="Log in to your IRONFORGE member account to manage bookings, schedule, attendance and membership.">
+<link rel="canonical" href="login.html"><meta name="robots" content="noindex,follow">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="login">
+<div id="header"></div>
+<main class="section container" style="max-width:460px">
+  <h1>Member Login</h1>
+  <p class="lead" style="margin:.6rem 0 1.4rem">Welcome back. Demo admin account: <b>admin@ironforge.fit</b> / <b>Admin@123</b></p>
+  <form id="login-form" class="panel">
+    <div class="field"><label for="email">Email</label><input type="email" id="email" name="email" required autocomplete="email"></div>
+    <div class="field"><label for="password">Password</label><input type="password" id="password" name="password" required autocomplete="current-password"></div>
+    <p class="form-msg" id="lg-msg" role="alert"></p>
+    <button class="btn btn-primary" style="width:100%">Log In</button>
+    <p style="font-size:.85rem;color:var(--muted);margin-top:.8rem">No account? <a href="register.html" style="color:var(--accent-2)">Join now</a> · <button type="button" id="reset-toggle" style="background:none;border:none;color:var(--accent-2);cursor:pointer;font:inherit;font-size:.85rem">Forgot password?</button></p>
+  </form>
+</main>
+<div id="footer"></div><div id="toasts" aria-live="polite"></div>
+<script src="js/data.js" defer></script><script src="js/core.js" defer></script><script src="js/member.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin Dashboard — IRONFORGE Gym</title>
+<meta name="description" content="IRONFORGE staff admin dashboard.">
+<link rel="canonical" href="admin.html"><meta name="robots" content="noindex,nofollow">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="admin">
+<div id="header"></div>
+<main class="container">
+  <div class="admin-layout">
+    <nav class="admin-nav" aria-label="Admin sections">
+      <button data-tab="overview" aria-current="true">Overview</button>
+      <button data-tab="members">Members</button>
+      <button data-tab="trainers">Trainers</button>
+      <button data-tab="plans">Plans</button>
+      <button data-tab="programs">Programs</button>
+      <button data-tab="classes">Classes</button>
+      <button data-tab="bookings">Bookings</button>
+      <button data-tab="attendance">Attendance</button>
+      <button data-tab="blog">Blog</button>
+      <button data-tab="reviews">Reviews</button>
+      <button data-tab="messages">Messages</button>
+      <button data-tab="notifications">Notifications</button>
+    </nav>
+    <div style="position:relative">
+      <button class="btn btn-primary btn-sm" id="add-btn" style="position:absolute;top:0;right:0;z-index:2">+ Add</button>
+      <div id="admin-view"></div>
+    </div>
+  </div>
+</main>
+<div id="footer"></div><div id="toasts" aria-live="polite"></div>
+<script src="js/data.js" defer></script><script src="js/core.js" defer></script><script src="js/admin.js" defer></script>
+</body>
+</html>

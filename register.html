@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Join IRONFORGE — Create Your Member Account</title>
+<meta name="description" content="Create your IRONFORGE account: book classes, plan workouts, track attendance and manage your membership.">
+<link rel="canonical" href="register.html"><meta name="robots" content="noindex,follow">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="register">
+<div id="header"></div>
+<main class="section container" style="max-width:460px">
+  <h1>Join IRONFORGE</h1>
+  <p class="lead" style="margin:.6rem 0 1.4rem">Free to create. Your first coached session is on us.</p>
+  <form id="reg-form" class="panel">
+    <div class="field"><label for="name">Full name</label><input id="name" name="name" required minlength="2" autocomplete="name"></div>
+    <div class="field"><label for="email">Email</label><input type="email" id="email" name="email" required autocomplete="email"></div>
+    <div class="field"><label for="password">Password (min 8 characters)</label><input type="password" id="password" name="password" required minlength="8" autocomplete="new-password"></div>
+    <div class="field"><label for="confirm">Confirm password</label><input type="password" id="confirm" name="confirm" required minlength="8" autocomplete="new-password"></div>
+    <div class="field"><label for="goal">Your main goal (optional)</label><input id="goal" name="goal" placeholder="e.g. build muscle, lose fat, first pull-up"></div>
+    <p class="form-msg" id="rg-msg" role="alert"></p>
+    <button class="btn btn-primary" style="width:100%">Create Account</button>
+    <p style="font-size:.85rem;color:var(--muted);margin-top:.8rem">Already a member? <a href="login.html" style="color:var(--accent-2)">Log in</a></p>
+  </form>
+</main>
+<div id="footer"></div><div id="toasts" aria-live="polite"></div>
+<script src="js/data.js" defer></script><script src="js/core.js" defer></script><script src="js/member.js" defer></script>
+</body>
+</html>

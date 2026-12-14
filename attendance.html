@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Attendance — Check In & Track Visits | IRONFORGE</title>
+<meta name="description" content="Check in and out of IRONFORGE, view your visit history and monthly consistency.">
+<link rel="canonical" href="attendance.html"><meta name="robots" content="noindex,follow">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="attendance">
+<div id="header"></div>
+<main class="container section">
+  <div class="breadcrumb"><a href="index.html">Home</a> / Attendance</div><h1>Attendance</h1>
+  <p class="lead" id="att-status" style="margin:.6rem 0 1rem">Loading…</p>
+  <button class="btn btn-primary btn-lg" id="check-btn">Check In</button>
+  <div id="att-stats" style="margin:1.4rem 0"></div>
+  <h2 style="font-size:1.2rem;margin-bottom:.8rem">Visit history</h2>
+  <div id="att-table"></div>
+</main>
+<div id="footer"></div><div id="toasts" aria-live="polite"></div>
+<script src="js/data.js" defer></script><script src="js/core.js" defer></script><script src="js/member.js" defer></script>
+</body>
+</html>

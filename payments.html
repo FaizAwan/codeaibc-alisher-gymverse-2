@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Checkout & Payment History — IRONFORGE Gym</title>
+<meta name="description" content="Subscribe to an IRONFORGE membership plan and view your transaction history and receipts.">
+<link rel="canonical" href="payments.html"><meta name="robots" content="noindex,follow">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="payments">
+<div id="header"></div>
+<main class="container section">
+  <div class="breadcrumb"><a href="index.html">Home</a> / Checkout</div><h1>Checkout</h1>
+  <div class="grid grid-2" style="margin-top:1.4rem;align-items:start">
+    <form id="pay-form" class="panel">
+      <h3>Payment details</h3>
+      <div class="field" style="margin-top:.8rem"><label for="plan-select">Plan</label><select id="plan-select"></select></div>
+      <div class="field"><label for="card">Card number (16 digits — demo mode)</label><input id="card" name="card" inputmode="numeric" placeholder="4242 4242 4242 4242" required></div>
+      <div class="grid grid-2" style="gap:.8rem">
+        <div class="field"><label for="exp">Expiry (MM/YY)</label><input id="exp" name="exp" placeholder="12/28" required></div>
+        <div class="field"><label for="cvc">CVC</label><input id="cvc" name="cvc" inputmode="numeric" placeholder="123" required></div>
+      </div>
+      <p class="form-msg" id="pay-msg" role="alert"></p>
+      <button class="btn btn-primary" style="width:100%">Pay</button>
+      <p style="font-size:.78rem;color:var(--muted);margin-top:.7rem">Demo mode: no real charge is made. Production uses Stripe with keys from environment variables (see README).</p>
+    </form>
+    <div class="panel"><h3>Order summary</h3>
+      <div class="price" id="checkout-price" style="margin:.6rem 0"></div>
+      <p id="checkout-summary" style="color:var(--muted);font-size:.9rem"></p></div>
+  </div>
+  <div id="pay-result" style="margin-top:1.2rem"></div>
+  <h2 style="font-size:1.2rem;margin:1.6rem 0 .8rem">Payment history</h2>
+  <div id="pay-history"></div>
+</main>
+<div id="footer"></div><div id="toasts" aria-live="polite"></div>
+<script src="js/data.js" defer></script><script src="js/core.js" defer></script><script src="js/member.js" defer></script>
+</body>
+</html>
