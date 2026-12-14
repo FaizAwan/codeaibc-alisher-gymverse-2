@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Exercise Library — Search by Muscle Group | IRONFORGE</title>
+<meta name="description" content="Searchable exercise database: chest, back, shoulders, biceps, triceps, legs, abs and cardio. Sets, reps, difficulty and equipment for each lift.">
+<link rel="canonical" href="exercises.html"><meta name="robots" content="index,follow">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="exercises">
+<div id="header"></div>
+<main>
+  <div class="page-head container"><div class="breadcrumb"><a href="index.html">Home</a> / Exercise Library</div><h1>Exercise Library</h1>
+  <p class="lead">24 coached lifts with target muscles, prescribed sets and technique cues.</p></div>
+  <section class="section container">
+    <div class="field" style="max-width:420px"><label for="ex-search">Search exercises</label>
+      <input id="ex-search" type="search" placeholder="Search by name or muscle…"></div>
+    <div class="chips" style="margin:1rem 0 1.4rem" role="group" aria-label="Filter by muscle group">
+      <button class="chip" data-filter="all" aria-pressed="true">All</button>
+      <button class="chip" data-filter="chest" aria-pressed="false">Chest</button>
+      <button class="chip" data-filter="back" aria-pressed="false">Back</button>
+      <button class="chip" data-filter="shoulders" aria-pressed="false">Shoulders</button>
+      <button class="chip" data-filter="biceps" aria-pressed="false">Biceps</button>
+      <button class="chip" data-filter="triceps" aria-pressed="false">Triceps</button>
+      <button class="chip" data-filter="legs" aria-pressed="false">Legs</button>
+      <button class="chip" data-filter="abs" aria-pressed="false">Abs</button>
+      <button class="chip" data-filter="cardio" aria-pressed="false">Cardio</button>
+    </div>
+    <div class="grid grid-3" id="ex-grid"></div>
+  </section>
+</main>
+<div id="footer"></div><div id="toasts" aria-live="polite"></div>
+<script src="js/data.js" defer></script><script src="js/core.js" defer></script><script src="js/main.js" defer></script>
+</body>
+</html>
